@@ -12,6 +12,7 @@
     "start": "node demo/index.mjs"
   },
   "dependencies": {
-    "is-number": "7.0.0"
+    "is-number": "7.0.0",
+    "is-odd": "3.0.1"
   }
 }
