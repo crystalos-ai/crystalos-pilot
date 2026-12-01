@@ -1,0 +1,8 @@
+{
+  "name": "crystal-policy-proof",
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/proof-member"
+  ],
+  "private": true
+}

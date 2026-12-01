@@ -1,0 +1,1 @@
+synthetic neighboring bytes only
